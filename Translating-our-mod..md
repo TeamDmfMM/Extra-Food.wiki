@@ -16,11 +16,15 @@ Step 3
 Read it,
 CREATE A COPY OF IT named something other then en_US.lang
 Add a comment at the top saying the language name in english, like
+
     ## Language: French
+
 then translate the stuff after the equal sings:
 
     tile.pizza.name=Pizza
+
 becomes
+
     tile.pizza.name=(insert pizza in your language here)
 
 Step 4
