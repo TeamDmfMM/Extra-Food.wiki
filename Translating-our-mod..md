@@ -5,30 +5,25 @@ In this guide, I will tell you how to translate the mod.
 
 Step 1
 ======
-Obtain a copy of the mod's source code, by cloning it from GitHub.
+Navigate through the repository to src/main/resources/assets/extrafood/lang
+You should be in a new repository.
+
+Clone THAT repository, not the main one.
 
 Step 2
 ======
-Find the en_US.lang file in src/main/resources/lang
+Inside the repository on your computer, create a new .lang file corresponding with your language
+
+(Refer to [this minecraft wiki page](http://minecraft.gamepedia.com/Language), the "locale code" is the name of the file)
 
 Step 3
 ======
-Read it,
-CREATE A COPY OF IT named something other then en_US.lang
-Add a comment at the top saying the language name in english, like
 
-    ## Language: French
-
-then translate the stuff after the equal sings:
-
-    tile.pizza.name=Pizza
-
+Go through the file and translate, for example
+    tile.Oven.name=Oven [Test Me!]
 becomes
-
-    tile.pizza.name=(insert pizza in your language here)
+    tile.Oven.name=(Oven [Test Me!] in your language)
 
 Step 4
 ======
-
-Make a pull request with your new lang file
-
+Make a pull request to the lang repository.
